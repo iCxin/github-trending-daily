@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:28:33.065Z",
+  "generatedAt": "2026-11-29T05:47:28.291Z",
   "since": "daily",
   "source": "https://github.com/trending",
   "boards": [
@@ -17,9 +17,9 @@
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 26393,
-          "forks": 2699,
-          "starsToday": 1608,
+          "stars": 27560,
+          "forks": 2857,
+          "starsToday": 1367,
           "rank": 1
         },
         {
@@ -30,9 +30,9 @@
           "description": "An agentic skills framework & software development methodology that works.",
           "language": "Shell",
           "languageColor": "#89e051",
-          "stars": 328495,
-          "forks": 29199,
-          "starsToday": 922,
+          "stars": 329277,
+          "forks": 29300,
+          "starsToday": 819,
           "rank": 2
         },
         {
@@ -43,9 +43,9 @@
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 67116,
-          "forks": 6174,
-          "starsToday": 666,
+          "stars": 67675,
+          "forks": 6251,
+          "starsToday": 561,
           "rank": 3
         },
         {
@@ -56,9 +56,9 @@
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 72308,
-          "forks": 9457,
-          "starsToday": 660,
+          "stars": 72642,
+          "forks": 9544,
+          "starsToday": 395,
           "rank": 4
         },
         {
@@ -69,9 +69,9 @@
           "description": "Cursor plugin specification and official plugins",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 20049,
-          "forks": 2242,
-          "starsToday": 243,
+          "stars": 20228,
+          "forks": 2321,
+          "starsToday": 215,
           "rank": 5
         },
         {
@@ -82,9 +82,9 @@
           "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 211828,
-          "forks": 11152,
-          "starsToday": 822,
+          "stars": 212439,
+          "forks": 11237,
+          "starsToday": 717,
           "rank": 6
         },
         {
@@ -95,9 +95,9 @@
           "description": "The official NGINX Open Source repository.",
           "language": "C",
           "languageColor": "#555555",
-          "stars": 33695,
-          "forks": 8485,
-          "starsToday": 146,
+          "stars": 33785,
+          "forks": 8539,
+          "starsToday": 135,
           "rank": 7
         },
         {
@@ -108,9 +108,9 @@
           "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
           "language": "C++",
           "languageColor": "#f34b7d",
-          "stars": 12975,
-          "forks": 3813,
-          "starsToday": 151,
+          "stars": 13059,
+          "forks": 3873,
+          "starsToday": 113,
           "rank": 8
         },
         {
@@ -121,9 +121,9 @@
           "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
           "languageColor": "#e34c26",
-          "stars": 74560,
-          "forks": 5032,
-          "starsToday": 725,
+          "stars": 75046,
+          "forks": 5115,
+          "starsToday": 495,
           "rank": 9
         },
         {
@@ -134,9 +134,9 @@
           "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 76466,
-          "forks": 6803,
-          "starsToday": 675,
+          "stars": 76963,
+          "forks": 6886,
+          "starsToday": 513,
           "rank": 10
         },
         {
@@ -147,9 +147,9 @@
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 13656,
-          "forks": 1632,
-          "starsToday": 311,
+          "stars": 13968,
+          "forks": 1711,
+          "starsToday": 293,
           "rank": 11
         },
         {
@@ -157,12 +157,12 @@
           "owner": "mjmirza",
           "name": "app-store-compliance",
           "url": "https://github.com/mjmirza/app-store-compliance",
-          "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+          "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
           "language": "Shell",
           "languageColor": "#89e051",
-          "stars": 8041,
-          "forks": 605,
-          "starsToday": 530,
+          "stars": 8739,
+          "forks": 703,
+          "starsToday": 908,
           "rank": 12
         },
         {
@@ -173,9 +173,9 @@
           "description": "The open-source agent for CI/CD reliability.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 16197,
-          "forks": 2164,
-          "starsToday": 328,
+          "stars": 16475,
+          "forks": 2232,
+          "starsToday": 272,
           "rank": 13
         },
         {
@@ -186,9 +186,9 @@
           "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 79559,
-          "forks": 5849,
-          "starsToday": 474,
+          "stars": 79993,
+          "forks": 5933,
+          "starsToday": 498,
           "rank": 14
         },
         {
@@ -199,9 +199,9 @@
           "description": "The only downloader you need. 下载器的集大成者。",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 20032,
-          "forks": 1276,
-          "starsToday": 836,
+          "stars": 20628,
+          "forks": 1356,
+          "starsToday": 654,
           "rank": 15
         },
         {
@@ -212,9 +212,9 @@
           "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 17711,
-          "forks": 2501,
-          "starsToday": 718,
+          "stars": 18252,
+          "forks": 2596,
+          "starsToday": 513,
           "rank": 16
         }
       ]
@@ -233,9 +233,9 @@
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 26393,
-          "forks": 2699,
-          "starsToday": 1608,
+          "stars": 27560,
+          "forks": 2857,
+          "starsToday": 1367,
           "rank": 1
         },
         {
@@ -246,9 +246,9 @@
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 67116,
-          "forks": 6174,
-          "starsToday": 666,
+          "stars": 67675,
+          "forks": 6251,
+          "starsToday": 561,
           "rank": 2
         },
         {
@@ -259,9 +259,9 @@
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 72308,
-          "forks": 9457,
-          "starsToday": 660,
+          "stars": 72642,
+          "forks": 9544,
+          "starsToday": 395,
           "rank": 3
         },
         {
@@ -272,9 +272,9 @@
           "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 76466,
-          "forks": 6803,
-          "starsToday": 675,
+          "stars": 76963,
+          "forks": 6886,
+          "starsToday": 513,
           "rank": 4
         },
         {
@@ -285,9 +285,9 @@
           "description": "The open-source agent for CI/CD reliability.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 16197,
-          "forks": 2164,
-          "starsToday": 328,
+          "stars": 16475,
+          "forks": 2232,
+          "starsToday": 272,
           "rank": 5
         },
         {
@@ -298,9 +298,9 @@
           "description": "The only downloader you need. 下载器的集大成者。",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 20032,
-          "forks": 1276,
-          "starsToday": 836,
+          "stars": 20628,
+          "forks": 1356,
+          "starsToday": 654,
           "rank": 6
         },
         {
@@ -311,9 +311,9 @@
           "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 17711,
-          "forks": 2501,
-          "starsToday": 718,
+          "stars": 18252,
+          "forks": 2596,
+          "starsToday": 513,
           "rank": 7
         },
         {
@@ -324,9 +324,9 @@
           "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 58886,
-          "forks": 4486,
-          "starsToday": 162,
+          "stars": 58964,
+          "forks": 4487,
+          "starsToday": 112,
           "rank": 8
         },
         {
@@ -337,9 +337,9 @@
           "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 42995,
-          "forks": 4557,
-          "starsToday": 62,
+          "stars": 43030,
+          "forks": 4565,
+          "starsToday": 28,
           "rank": 9
         },
         {
@@ -350,8 +350,8 @@
           "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 47719,
-          "forks": 18412,
+          "stars": 47732,
+          "forks": 18424,
           "starsToday": 22,
           "rank": 10
         },
@@ -363,9 +363,9 @@
           "description": "Python tool for converting files and office documents to Markdown.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 198788,
-          "forks": 15105,
-          "starsToday": 167,
+          "stars": 198889,
+          "forks": 15118,
+          "starsToday": 133,
           "rank": 11
         },
         {
@@ -376,9 +376,9 @@
           "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 10149,
-          "forks": 1373,
-          "starsToday": 28,
+          "stars": 10167,
+          "forks": 1377,
+          "starsToday": 23,
           "rank": 12
         },
         {
@@ -389,9 +389,9 @@
           "description": "A PyTorch native platform for training generative AI models",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 6000,
-          "forks": 1105,
-          "starsToday": 10,
+          "stars": 6003,
+          "forks": 1109,
+          "starsToday": 4,
           "rank": 13
         },
         {
@@ -402,9 +402,9 @@
           "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 1728,
-          "forks": 356,
-          "starsToday": 29,
+          "stars": 1737,
+          "forks": 357,
+          "starsToday": 16,
           "rank": 14
         },
         {
@@ -415,9 +415,9 @@
           "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 3161,
-          "forks": 2862,
-          "starsToday": 5,
+          "stars": 3165,
+          "forks": 2873,
+          "starsToday": 7,
           "rank": 15
         },
         {
@@ -428,9 +428,9 @@
           "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 5162,
-          "forks": 724,
-          "starsToday": 74,
+          "stars": 5266,
+          "forks": 740,
+          "starsToday": 96,
           "rank": 16
         },
         {
@@ -441,9 +441,9 @@
           "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 9820,
-          "forks": 1021,
-          "starsToday": 282,
+          "stars": 9889,
+          "forks": 1032,
+          "starsToday": 139,
           "rank": 17
         },
         {
@@ -454,23 +454,10 @@
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 43492,
-          "forks": 5488,
-          "starsToday": 150,
+          "stars": 43783,
+          "forks": 5849,
+          "starsToday": 207,
           "rank": 18
-        },
-        {
-          "fullName": "samuelgursky/davinci-resolve-mcp",
-          "owner": "samuelgursky",
-          "name": "davinci-resolve-mcp",
-          "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
-          "description": "MCP server integration for DaVinci Resolve Studio",
-          "language": "Python",
-          "languageColor": "#3572A5",
-          "stars": 4464,
-          "forks": 512,
-          "starsToday": 57,
-          "rank": 19
         },
         {
           "fullName": "github/spec-kit",
@@ -480,10 +467,10 @@
           "description": "💫 Toolkit to help you get started with SDD or any other process!",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 152389,
-          "forks": 13687,
-          "starsToday": 633,
-          "rank": 20
+          "stars": 152762,
+          "forks": 13716,
+          "starsToday": 516,
+          "rank": 19
         },
         {
           "fullName": "phone-harness/phone-harness",
@@ -493,10 +480,10 @@
           "description": "let your agent control your phone",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 6179,
-          "forks": 648,
-          "starsToday": 187,
-          "rank": 21
+          "stars": 6363,
+          "forks": 673,
+          "starsToday": 211,
+          "rank": 20
         },
         {
           "fullName": "odoo/odoo",
@@ -506,10 +493,10 @@
           "description": "Odoo. Open Source Apps To Grow Your Business.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 56166,
-          "forks": 34433,
-          "starsToday": 33,
-          "rank": 22
+          "stars": 56184,
+          "forks": 34439,
+          "starsToday": 23,
+          "rank": 21
         },
         {
           "fullName": "agentscope-ai/agentscope",
@@ -519,10 +506,10 @@
           "description": "Build and run agents you can see, understand and trust.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 36834,
-          "forks": 3950,
-          "starsToday": 59,
-          "rank": 23
+          "stars": 36864,
+          "forks": 3952,
+          "starsToday": 42,
+          "rank": 22
         },
         {
           "fullName": "google-research/paper-orchestra",
@@ -532,10 +519,10 @@
           "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 6684,
-          "forks": 856,
-          "starsToday": 110,
-          "rank": 24
+          "stars": 6795,
+          "forks": 863,
+          "starsToday": 162,
+          "rank": 23
         }
       ]
     },
@@ -553,9 +540,9 @@
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 311997,
-          "forks": 45836,
-          "starsToday": 570,
+          "stars": 312598,
+          "forks": 45911,
+          "starsToday": 700,
           "rank": 1
         },
         {
@@ -566,9 +553,9 @@
           "description": "web development for the rest of us",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 89854,
-          "forks": 6019,
-          "starsToday": 53,
+          "stars": 89922,
+          "forks": 6003,
+          "starsToday": 95,
           "rank": 2
         },
         {
@@ -579,9 +566,9 @@
           "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 10446,
-          "forks": 1316,
-          "starsToday": 15,
+          "stars": 10459,
+          "forks": 1318,
+          "starsToday": 11,
           "rank": 3
         },
         {
@@ -592,9 +579,9 @@
           "description": "Vercel's official collection of agent skills",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 35049,
-          "forks": 3061,
-          "starsToday": 53,
+          "stars": 35105,
+          "forks": 3064,
+          "starsToday": 61,
           "rank": 4
         },
         {
@@ -605,9 +592,9 @@
           "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 4968,
-          "forks": 464,
-          "starsToday": 42,
+          "stars": 4989,
+          "forks": 467,
+          "starsToday": 31,
           "rank": 5
         },
         {
@@ -618,9 +605,9 @@
           "description": "Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, i…",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 1343,
+          "stars": 1344,
           "forks": 209,
-          "starsToday": 2,
+          "starsToday": 3,
           "rank": 6
         },
         {
@@ -631,9 +618,9 @@
           "description": "WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 3540,
-          "forks": 389,
-          "starsToday": 27,
+          "stars": 3559,
+          "forks": 391,
+          "starsToday": 24,
           "rank": 7
         },
         {
@@ -644,9 +631,9 @@
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 200266,
-          "forks": 11391,
-          "starsToday": 713,
+          "stars": 200929,
+          "forks": 11440,
+          "starsToday": 817,
           "rank": 8
         },
         {
@@ -657,9 +644,9 @@
           "description": "Use Codex from Claude Code to review code or delegate tasks.",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 35497,
-          "forks": 2477,
-          "starsToday": 16,
+          "stars": 35514,
+          "forks": 2479,
+          "starsToday": 26,
           "rank": 9
         },
         {
@@ -670,9 +657,9 @@
           "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 1893,
-          "forks": 213,
-          "starsToday": 33,
+          "stars": 1844,
+          "forks": 212,
+          "starsToday": 31,
           "rank": 10
         },
         {
@@ -683,9 +670,9 @@
           "description": "jQuery JavaScript Library",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 60067,
+          "stars": 60057,
           "forks": 20634,
-          "starsToday": 32,
+          "starsToday": 14,
           "rank": 11
         }
       ]
@@ -704,9 +691,9 @@
           "description": "Cursor plugin specification and official plugins",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 20049,
-          "forks": 2242,
-          "starsToday": 243,
+          "stars": 20228,
+          "forks": 2321,
+          "starsToday": 215,
           "rank": 1
         },
         {
@@ -717,9 +704,9 @@
           "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 211828,
-          "forks": 11152,
-          "starsToday": 822,
+          "stars": 212439,
+          "forks": 11237,
+          "starsToday": 717,
           "rank": 2
         },
         {
@@ -730,9 +717,9 @@
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 13656,
-          "forks": 1632,
-          "starsToday": 311,
+          "stars": 13968,
+          "forks": 1711,
+          "starsToday": 293,
           "rank": 3
         },
         {
@@ -743,9 +730,9 @@
           "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 79559,
-          "forks": 5849,
-          "starsToday": 474,
+          "stars": 79993,
+          "forks": 5933,
+          "starsToday": 498,
           "rank": 4
         },
         {
@@ -756,9 +743,9 @@
           "description": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 25997,
-          "forks": 828,
-          "starsToday": 58,
+          "stars": 26019,
+          "forks": 829,
+          "starsToday": 34,
           "rank": 5
         },
         {
@@ -769,9 +756,9 @@
           "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 58612,
-          "forks": 5915,
-          "starsToday": 55,
+          "stars": 58625,
+          "forks": 5913,
+          "starsToday": 38,
           "rank": 6
         },
         {
@@ -782,9 +769,9 @@
           "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 29865,
-          "forks": 3151,
-          "starsToday": 26,
+          "stars": 29884,
+          "forks": 3156,
+          "starsToday": 17,
           "rank": 7
         },
         {
@@ -795,9 +782,9 @@
           "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 3698,
-          "forks": 1897,
-          "starsToday": 63,
+          "stars": 3760,
+          "forks": 1922,
+          "starsToday": 89,
           "rank": 8
         },
         {
@@ -808,9 +795,9 @@
           "description": "The open alternative to Salesforce, designed for AI.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 61576,
-          "forks": 10213,
-          "starsToday": 46,
+          "stars": 61624,
+          "forks": 10224,
+          "starsToday": 61,
           "rank": 9
         },
         {
@@ -821,9 +808,9 @@
           "description": "Email for professionals and teams",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 7793,
-          "forks": 1403,
-          "starsToday": 41,
+          "stars": 7916,
+          "forks": 1429,
+          "starsToday": 76,
           "rank": 10
         },
         {
@@ -834,9 +821,9 @@
           "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 78981,
-          "forks": 5267,
-          "starsToday": 114,
+          "stars": 79096,
+          "forks": 5280,
+          "starsToday": 170,
           "rank": 11
         },
         {
@@ -847,9 +834,9 @@
           "description": "WebGL2 powered visualization framework",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 14833,
-          "forks": 2310,
-          "starsToday": 2,
+          "stars": 14840,
+          "forks": 2312,
+          "starsToday": 3,
           "rank": 12
         },
         {
@@ -860,9 +847,9 @@
           "description": "Spec-driven development (SDD) for AI coding assistants.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 75910,
-          "forks": 5206,
-          "starsToday": 92,
+          "stars": 75954,
+          "forks": 5210,
+          "starsToday": 72,
           "rank": 13
         },
         {
@@ -873,9 +860,9 @@
           "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 36988,
-          "forks": 1214,
-          "starsToday": 17,
+          "stars": 37009,
+          "forks": 1221,
+          "starsToday": 21,
           "rank": 14
         },
         {
@@ -886,9 +873,9 @@
           "description": "Open-source document signature platform. Not affiliated with DocuSign.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 3584,
-          "forks": 768,
-          "starsToday": 197,
+          "stars": 3725,
+          "forks": 798,
+          "starsToday": 315,
           "rank": 15
         },
         {
@@ -899,9 +886,9 @@
           "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 2726,
-          "forks": 368,
-          "starsToday": 29,
+          "stars": 2747,
+          "forks": 369,
+          "starsToday": 28,
           "rank": 16
         },
         {
@@ -912,9 +899,9 @@
           "description": "The open source coding agent.",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 229660,
-          "forks": 31276,
-          "starsToday": 277,
+          "stars": 229857,
+          "forks": 31319,
+          "starsToday": 250,
           "rank": 17
         },
         {
@@ -925,9 +912,9 @@
           "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 124384,
-          "forks": 16071,
-          "starsToday": 235,
+          "stars": 124572,
+          "forks": 16107,
+          "starsToday": 233,
           "rank": 18
         }
       ]
@@ -946,9 +933,9 @@
           "description": "OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 2382,
-          "forks": 353,
-          "starsToday": 12,
+          "stars": 2390,
+          "forks": 358,
+          "starsToday": 14,
           "rank": 1
         },
         {
@@ -959,9 +946,9 @@
           "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 35192,
-          "forks": 5667,
-          "starsToday": 77,
+          "stars": 35231,
+          "forks": 5682,
+          "starsToday": 48,
           "rank": 2
         },
         {
@@ -972,9 +959,9 @@
           "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 6100,
-          "forks": 880,
-          "starsToday": 95,
+          "stars": 6145,
+          "forks": 889,
+          "starsToday": 49,
           "rank": 3
         },
         {
@@ -985,9 +972,9 @@
           "description": "Agent Substrate: the core system",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 8537,
-          "forks": 954,
-          "starsToday": 119,
+          "stars": 8562,
+          "forks": 957,
+          "starsToday": 48,
           "rank": 4
         },
         {
@@ -998,9 +985,9 @@
           "description": "Modern Docker Management, Designed for Everyone",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 10653,
-          "forks": 599,
-          "starsToday": 77,
+          "stars": 10685,
+          "forks": 602,
+          "starsToday": 40,
           "rank": 5
         },
         {
@@ -1011,9 +998,9 @@
           "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 58225,
-          "forks": 7665,
-          "starsToday": 132,
+          "stars": 58304,
+          "forks": 7676,
+          "starsToday": 86,
           "rank": 6
         },
         {
@@ -1024,9 +1011,9 @@
           "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 17989,
+          "stars": 18003,
           "forks": 1746,
-          "starsToday": 36,
+          "starsToday": 20,
           "rank": 7
         },
         {
@@ -1037,9 +1024,9 @@
           "description": "High-Performance server for NATS.io, the cloud and edge native messaging system.",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 21195,
-          "forks": 2070,
-          "starsToday": 27,
+          "stars": 21211,
+          "forks": 2071,
+          "starsToday": 21,
           "rank": 8
         },
         {
@@ -1050,9 +1037,9 @@
           "description": "Beads - A memory upgrade for your coding agent",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 29175,
-          "forks": 1964,
-          "starsToday": 43,
+          "stars": 29213,
+          "forks": 1965,
+          "starsToday": 40,
           "rank": 9
         },
         {
@@ -1063,9 +1050,9 @@
           "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 13479,
+          "stars": 13482,
           "forks": 1251,
-          "starsToday": 13,
+          "starsToday": 2,
           "rank": 10
         },
         {
@@ -1076,9 +1063,9 @@
           "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 2728,
-          "forks": 738,
-          "starsToday": 14,
+          "stars": 2736,
+          "forks": 740,
+          "starsToday": 9,
           "rank": 11
         },
         {
@@ -1089,9 +1076,9 @@
           "description": "Develop desktop apps with native UI or web frontend in Go",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 7080,
+          "stars": 7123,
           "forks": 461,
-          "starsToday": 133,
+          "starsToday": 60,
           "rank": 12
         },
         {
@@ -1102,9 +1089,9 @@
           "description": "视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
           "language": "Go",
           "languageColor": "#00ADD8",
-          "stars": 21604,
+          "stars": 21630,
           "forks": 2649,
-          "starsToday": 15,
+          "starsToday": 16,
           "rank": 13
         }
       ]
@@ -1123,9 +1110,9 @@
           "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 46252,
-          "forks": 3286,
-          "starsToday": 48,
+          "stars": 46273,
+          "forks": 3289,
+          "starsToday": 28,
           "rank": 1
         },
         {
@@ -1136,9 +1123,9 @@
           "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 6110,
-          "forks": 249,
-          "starsToday": 17,
+          "stars": 6262,
+          "forks": 254,
+          "starsToday": 98,
           "rank": 2
         },
         {
@@ -1149,9 +1136,9 @@
           "description": "Extremely fast Query Engine for DataFrames, written in Rust",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 40553,
-          "forks": 3275,
-          "starsToday": 17,
+          "stars": 40571,
+          "forks": 3277,
+          "starsToday": 24,
           "rank": 3
         },
         {
@@ -1162,9 +1149,9 @@
           "description": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 31739,
-          "forks": 2889,
-          "starsToday": 163,
+          "stars": 31784,
+          "forks": 2895,
+          "starsToday": 76,
           "rank": 4
         },
         {
@@ -1175,9 +1162,9 @@
           "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 45937,
-          "forks": 6706,
-          "starsToday": 11,
+          "stars": 45940,
+          "forks": 6709,
+          "starsToday": 18,
           "rank": 5
         },
         {
@@ -1188,9 +1175,9 @@
           "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 34396,
-          "forks": 3612,
-          "starsToday": 183,
+          "stars": 34484,
+          "forks": 3619,
+          "starsToday": 114,
           "rank": 6
         },
         {
@@ -1201,9 +1188,9 @@
           "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 5597,
-          "forks": 384,
-          "starsToday": 9,
+          "stars": 5604,
+          "forks": 424,
+          "starsToday": 8,
           "rank": 7
         },
         {
@@ -1214,9 +1201,9 @@
           "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 9294,
-          "forks": 1034,
-          "starsToday": 15,
+          "stars": 9308,
+          "forks": 1037,
+          "starsToday": 16,
           "rank": 8
         },
         {
@@ -1227,9 +1214,9 @@
           "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 88065,
-          "forks": 5668,
-          "starsToday": 133,
+          "stars": 88142,
+          "forks": 5672,
+          "starsToday": 99,
           "rank": 9
         },
         {
@@ -1240,9 +1227,9 @@
           "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 131875,
-          "forks": 21358,
-          "starsToday": 224,
+          "stars": 131978,
+          "forks": 21386,
+          "starsToday": 130,
           "rank": 10
         },
         {
@@ -1253,9 +1240,9 @@
           "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 11838,
-          "forks": 1387,
-          "starsToday": 30,
+          "stars": 11864,
+          "forks": 1388,
+          "starsToday": 28,
           "rank": 11
         },
         {
@@ -1266,9 +1253,9 @@
           "description": "Generate any location from the real world in Minecraft with a high level of detail.",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 18873,
-          "forks": 1597,
-          "starsToday": 15,
+          "stars": 18886,
+          "forks": 1596,
+          "starsToday": 16,
           "rank": 12
         },
         {
@@ -1279,9 +1266,9 @@
           "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 9809,
+          "stars": 9823,
           "forks": 858,
-          "starsToday": 22,
+          "starsToday": 21,
           "rank": 13
         },
         {
@@ -1292,9 +1279,9 @@
           "description": "A Flash Player emulator written in Rust",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 18974,
-          "forks": 1205,
-          "starsToday": 7,
+          "stars": 18985,
+          "forks": 1208,
+          "starsToday": 16,
           "rank": 14
         }
       ]
@@ -1313,9 +1300,9 @@
           "description": "JDK main-line development https://openjdk.org/projects/jdk",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 23589,
-          "forks": 6557,
-          "starsToday": 5,
+          "stars": 23592,
+          "forks": 6558,
+          "starsToday": 6,
           "rank": 1
         },
         {
@@ -1326,9 +1313,9 @@
           "description": "Open Source Identity and Access Management For Modern Applications and Services",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 38096,
-          "forks": 9259,
-          "starsToday": 27,
+          "stars": 38111,
+          "forks": 9263,
+          "starsToday": 22,
           "rank": 2
         },
         {
@@ -1339,9 +1326,9 @@
           "description": "🔎 Open source distributed and RESTful search engine.",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 14083,
-          "forks": 3029,
-          "starsToday": 6,
+          "stars": 14085,
+          "forks": 3028,
+          "starsToday": 4,
           "rank": 3
         },
         {
@@ -1352,9 +1339,9 @@
           "description": "Free universal database tool and SQL client",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 52559,
+          "stars": 52567,
           "forks": 4476,
-          "starsToday": 18,
+          "starsToday": 12,
           "rank": 4
         },
         {
@@ -1365,9 +1352,9 @@
           "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
           "language": "Rust",
           "languageColor": "#dea584",
-          "stars": 10721,
-          "forks": 1541,
-          "starsToday": 6,
+          "stars": 10722,
+          "forks": 1543,
+          "starsToday": 2,
           "rank": 5
         },
         {
@@ -1378,9 +1365,9 @@
           "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 4538,
+          "stars": 4544,
           "forks": 885,
-          "starsToday": 9,
+          "starsToday": 6,
           "rank": 6
         },
         {
@@ -1391,9 +1378,9 @@
           "description": "Disable Player Chat Reporting and make user messages untrackable.",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 1281,
-          "forks": 309,
-          "starsToday": 5,
+          "stars": 1286,
+          "forks": 312,
+          "starsToday": 6,
           "rank": 7
         },
         {
@@ -1404,9 +1391,9 @@
           "description": "Dual pane Android file manager with focus on APKs",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 717,
+          "stars": 722,
           "forks": 95,
-          "starsToday": 9,
+          "starsToday": 6,
           "rank": 8
         },
         {
@@ -1417,9 +1404,9 @@
           "description": "Apache Polaris, the interoperable, open source catalog for Apache Iceberg",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 2127,
-          "forks": 582,
-          "starsToday": 1,
+          "stars": 2129,
+          "forks": 581,
+          "starsToday": 3,
           "rank": 9
         },
         {
@@ -1432,7 +1419,7 @@
           "languageColor": "#b07219",
           "stars": 25033,
           "forks": 6630,
-          "starsToday": 2,
+          "starsToday": 3,
           "rank": 10
         },
         {
@@ -1443,9 +1430,9 @@
           "description": "Apache Kafka® running on Kubernetes",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 5988,
-          "forks": 1577,
-          "starsToday": 3,
+          "stars": 5989,
+          "forks": 1578,
+          "starsToday": 4,
           "rank": 11
         },
         {
@@ -1456,9 +1443,9 @@
           "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 13453,
+          "stars": 13455,
           "forks": 2716,
-          "starsToday": 6,
+          "starsToday": 3,
           "rank": 12
         },
         {
@@ -1471,7 +1458,7 @@
           "languageColor": "#b07219",
           "stars": 9840,
           "forks": 2482,
-          "starsToday": 4,
+          "starsToday": 0,
           "rank": 13
         },
         {
@@ -1482,9 +1469,9 @@
           "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 12296,
+          "stars": 12297,
           "forks": 2696,
-          "starsToday": 3,
+          "starsToday": 2,
           "rank": 14
         },
         {
@@ -1495,8 +1482,8 @@
           "description": "Apache NiFi",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 6341,
-          "forks": 3010,
+          "stars": 6344,
+          "forks": 3009,
           "starsToday": 2,
           "rank": 15
         },
@@ -1508,9 +1495,9 @@
           "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 30390,
-          "forks": 3557,
-          "starsToday": 19,
+          "stars": 30386,
+          "forks": 3556,
+          "starsToday": 7,
           "rank": 16
         },
         {
@@ -1521,9 +1508,9 @@
           "description": "Apache Fineract",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 2677,
-          "forks": 3026,
-          "starsToday": 6,
+          "stars": 2679,
+          "forks": 3030,
+          "starsToday": 4,
           "rank": 17
         },
         {
@@ -1534,7 +1521,7 @@
           "description": "Apache Solr open-source search software",
           "language": "Java",
           "languageColor": "#b07219",
-          "stars": 1708,
+          "stars": 1709,
           "forks": 874,
           "starsToday": 1,
           "rank": 18
